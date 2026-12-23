@@ -1,44 +1,24 @@
-# Olá, eu sou o Emanuel Marinho! 👋
+# Emanuel Marinho
 
-### Psicólogo em transição para o Desenvolvimento de Software | Full-Stack & Backend
+Analista de Dados em formação | Python • SQL • Pandas | Back-End (Node.js & TypeScript)
 
-Sou um apaixonado por resolver problemas, seja através da compreensão do comportamento humano ou através de linhas de código. Atualmente, curso o 4º semestre de **Análise e Desenvolvimento de Sistemas na UNIFOR** e estou focado em construir soluções robustas e escaláveis, unindo **Hard Skills técnicas** com a **Empatia e Comunicação** herdadas da minha experiência clínica e em RH.
+Sou psicólogo clínico e estou concluindo Análise e Desenvolvimento de Sistemas (ADS) na UNIFOR. Hoje meu foco é entrar no mercado de tecnologia como **Analista de Dados Júnior** — usando Python, SQL e análise exploratória para resolver problemas reais de negócio — sem abrir mão da minha base em desenvolvimento Back-End.
 
----
+### Experiência relevante
+- **Unimed Fortaleza** (Helpdesk / Sistemas Hospitalares): suporte N1/N2 em MV, Soul, PEP e Painel de Indicadores, usando SQL e análise de dados no dia a dia para investigar chamados e apoiar melhorias de fluxo.
+- **Escola Atlântico Avanti** (Residência TIC-20): desenvolvimento em equipe com Node.js, React e metodologias ágeis.
+- **Psicologia Clínica e RH:** mais de 10 anos coletando informações, avaliando padrões de comportamento e comunicando resultados de forma clara.
 
-### 🚀 Sobre Mim
+### Ferramentas que uso
+- **Dados:** Python, Pandas, NumPy, SQL (PostgreSQL, MySQL, SQLite)
+- **Back-End & Web:** Node.js, TypeScript, JavaScript, APIs REST
+- **Outros:** Git/GitHub, Docker, Scrum
 
-- 🎓 **Educação:** Graduado em Psicologia, Pós-graduado em Neuro-psico-diagnóstico e agora mergulhado no mundo da tecnologia.
-- 🛠️ **Foco Atual:** Desenvolvimento Backend com Node.js e TypeScript.
-- 🏆 **Experiência:** Participante da Residência em TIC-20 (Foco em Scrum e Sistemas) e do Hackathon Ronald McDonald.
-
----
-
-### 💻 Stack Tecnológica
-
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Linguagens** | Python, JavaScript, TypeScript, Java, Clojure, PHP |
-| **Backend** | Node.js, Spring Boot, Clean Architecture |
-| **Ferramentas** | Git, Docker, Scrum, APIs REST |
-| **Data Science** | Análise de dados com Python |
-
----
-
-### 📊 Estatísticas de Contribuição
-
+### Estatísticas
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=emanuelmarinhodev&theme=dracula" alt="Sequência de contribuições" />
 </p>
 
----
-
-### 📫 Vamos conversar?
-
-Se você busca um desenvolvedor que entende de arquitetura de software, mas que também sabe trabalhar em equipe e entende as dores do usuário final, vamos nos conectar!
-
+### Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuelmarinhodev/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emanuel_sales12@hotmail.com)
-
----
-*“A tecnologia é feita por pessoas e para pessoas. Meu objetivo é humanizar o código e otimizar processos.”*
